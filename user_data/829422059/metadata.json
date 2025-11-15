@@ -1,0 +1,30 @@
+[
+  {
+    "userId": 829422059,
+    "timestamp": "2025-11-15T23:17:52.859Z",
+    "duration": 2,
+    "fileSize": 11632,
+    "fileName": "voice_1763248672624.ogg"
+  },
+  {
+    "userId": 829422059,
+    "timestamp": "2025-11-15T23:18:02.794Z",
+    "duration": 3,
+    "fileSize": 14061,
+    "fileName": "voice_1763248682483.ogg"
+  },
+  {
+    "userId": 829422059,
+    "timestamp": "2025-11-15T23:18:08.542Z",
+    "duration": 3,
+    "fileSize": 12102,
+    "fileName": "voice_1763248688369.ogg"
+  },
+  {
+    "userId": 829422059,
+    "timestamp": "2025-11-15T23:19:48.525Z",
+    "duration": 6,
+    "fileSize": 23809,
+    "fileName": "voice_1763248788254.ogg"
+  }
+]
